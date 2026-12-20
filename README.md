@@ -1,6 +1,5 @@
-<!-- Tip: Kamu juga bisa mengunduh banner.svg dari ProfilMD dan mengganti URL di bawah menjadi ./banner.svg -->
 <p align="left">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D7A5F&height=210&section=header&text=Dimas%20Andrean&fontSize=46&fontColor=ffffff&fontAlignY=40&desc=Full-Stack%20Developer%20%26%20UI%20Engineer&descAlignY=62&descSize=20" alt="Banner profil Dimas Andrean" width="100%" />
+  <img src="./banner.svg" alt="Banner profil Dimas Andrean" width="100%" />
 </p>
 
 ## Halo, saya Dimas Andrean — Indonesia
