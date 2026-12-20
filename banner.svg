@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="290" viewBox="0 0 1200 290" role="img" aria-label="Banner terminal Dimas Andrean">
+  <rect width="1200" height="290" rx="16" fill="#0D1117"/>
+  <rect x="1" y="1" width="1198" height="288" rx="15" fill="none" stroke="#30363D" stroke-width="2"/>
+  <rect x="0" y="0" width="1200" height="44" rx="16" fill="#161B22"/>
+  <rect x="0" y="28" width="1200" height="16" fill="#161B22"/>
+  <line x1="0" y1="44" x2="1200" y2="44" stroke="#30363D" stroke-width="1"/>
+  <circle cx="28" cy="22" r="6" fill="#FF5F56"/>
+  <circle cx="48" cy="22" r="6" fill="#FFBD2E"/>
+  <circle cx="68" cy="22" r="6" fill="#27C93F"/>
+  <text x="600" y="27" text-anchor="middle" font-family="JetBrains Mono, ui-monospace, monospace" font-size="13" fill="#8B949E">dimm26@github — profil.sh</text>
+  <text x="56" y="102" font-family="JetBrains Mono, ui-monospace, monospace" font-size="18" fill="#0D7A5F">$ whoami</text>
+  <text x="56" y="158" font-family="Plus Jakarta Sans, system-ui, sans-serif" font-size="52" font-weight="800" fill="#F0F6FC" letter-spacing="-0.02em">Dimas Andrean</text>
+  <text x="56" y="202" font-family="JetBrains Mono, ui-monospace, monospace" font-size="20" fill="#C9D1D9">Full-Stack Developer &amp; UI Engineer</text>
+  <text x="56" y="242" font-family="JetBrains Mono, ui-monospace, monospace" font-size="15" fill="#8B949E"># Membangun aplikasi web yang cepat, rapi, dan nyaman dipakai.</text>
+</svg>
