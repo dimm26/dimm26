@@ -11,7 +11,7 @@ Saya suka mengubah ide menjadi produk digital yang bersih dari sisi antarmuka ma
 
 ```yaml
 nama      : "Dimas Andrean"
-peran     : "Full-Stack Developer & UI Engineer"
+peran     : "IT Junior"
 lokasi    : "Indonesia"
 proyek    : "Aplikasi web full-stack dengan React, TypeScript, dan Node.js"
 belajar   : "Arsitektur terdistribusi, Go, dan optimasi rendering web"
